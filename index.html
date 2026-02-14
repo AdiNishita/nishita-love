@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Nishita ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+html,body{
+  width:100%;
+  height:100%;
+  overflow:hidden;
+}
+
+body{
+  color:white;
+  background:linear-gradient(-45deg,#ff6ec4,#6ec6ff,#ff99cc,#5da9ff);
+  background-size:400% 400%;
+  animation:gradientFlow 15s ease infinite;
+}
+
+@keyframes gradientFlow{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+.page{
+  position:absolute;
+  width:100%;
+  height:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  text-align:center;
+  padding:25px;
+  opacity:0;
+  transform:translateX(40px);
+  filter:blur(6px);
+  transition:all 1s ease;
+}
+
+.page.active{
+  opacity:1;
+  transform:translateX(0);
+  filter:blur(0);
+  z-index:2;
+}
+
+h1{
+  font-size:2.4rem;
+  margin-bottom:20px;
+  text-shadow:0 5px 25px rgba(0,0,0,.4);
+}
+
+p{
+  font-size:1.2rem;
+  line-height:1.7;
+}
+
+/* ❤️ Heart Button */
+.heart-btn{
+  margin-top:40px;
+  width:85px;
+  height:85px;
+  background:#ff3b7d;
+  position:relative;
+  transform:rotate(-45deg);
+  cursor:pointer;
+  animation:heartbeat 1.3s infinite;
+  box-shadow:0 0 35px rgba(255,59,125,0.9);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.heart-btn:before,
+.heart-btn:after{
+  content:"";
+  position:absolute;
+  width:85px;
+  height:85px;
+  background:#ff3b7d;
+  border-radius:50%;
+}
+
+.heart-btn:before{top:-42px;left:0;}
+.heart-btn:after{left:42px;top:0;}
+
+.heart-btn span{
+  transform:rotate(45deg);
+  font-size:14px;
+  font-weight:600;
+  z-index:2;
+}
+
+@keyframes heartbeat{
+  0%{transform:rotate(-45deg) scale(1)}
+  50%{transform:rotate(-45deg) scale(1.15)}
+  100%{transform:rotate(-45deg) scale(1)}
+}
+
+/* Nicknames */
+.names{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  font-size:1.6rem;
+}
+
+.names span{
+  animation:floatName 3s ease-in-out infinite;
+}
+
+.names span:nth-child(odd){
+  animation-delay:1s;
+}
+
+@keyframes floatName{
+  0%{transform:translateY(0)}
+  50%{transform:translateY(-6px)}
+  100%{transform:translateY(0)}
+}
+
+/* GIF */
+.gif-container img{
+  max-width:90%;
+  max-height:50vh;
+  border-radius:20px;
+  box-shadow:0 10px 40px rgba(0,0,0,0.4);
+  margin-bottom:20px;
+}
+
+/* Floating hearts */
+.heart{
+  position:absolute;
+  bottom:-20px;
+  font-size:18px;
+  animation:float 8s linear infinite;
+  opacity:0.8;
+}
+
+@keyframes float{
+  0%{transform:translateY(0);opacity:0}
+  10%{opacity:1}
+  100%{transform:translateY(-110vh);opacity:0}
+}
+
+@media(max-width:600px){
+  h1{font-size:2rem}
+  p{font-size:1.05rem}
+  .names{font-size:1.3rem}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 AUDIO -->
+<audio id="bgMusic" src="newaud.mp3" loop></audio>
+
+<!-- Slide 1 -->
+<div class="page active">
+  <h1>Happy Valentine’s Day Baby💖</h1>
+  <p>Nishita 🌸</p>
+  <div class="heart-btn" onclick="nextPage()">
+    <span>Click Me</span>
+  </div>
+</div>
+
+<!-- Slide 2 -->
+<div class="page">
+  <h1>I Love You ❤️</h1>
+  <p>Moi tumak bhal pau gukhani 🫶</p>
+  <div class="heart-btn" onclick="nextPage()">
+    <span>Click Me</span>
+  </div>
+</div>
+
+<!-- Slide 3 -->
+<div class="page">
+  <div class="names">
+    <span>My Cutie 🥺💗</span>
+    <span>My Baby ❤️</span>
+    <span>My Maini 💙</span>
+    <span>Gukhani 🫶</span>
+    <span>Deha 💞</span>
+    <span>Maina 🌸</span>
+  </div>
+  <div class="heart-btn" onclick="nextPage()">
+    <span>Click Me</span>
+  </div>
+</div>
+
+<!-- Slide 4 -->
+<div class="page">
+  <h1>You Are My Favorite Person 💗</h1>
+  <p>I feel lucky to have you every single day 🥺💖</p>
+  <div class="heart-btn" onclick="nextPage()">
+    <span>Click Me</span>
+  </div>
+</div>
+
+<!-- Slide 5 (GIF) -->
+<div class="page">
+  <h1>For You 🫶</h1>
+  <div class="gif-container">
+    <img src="https://imgs.search.brave.com/8ne0pBe3Nfb8vy6iChFYRv41a_-FYgehPCBbWNHAsfs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS50ZW5vci5jb20v/RmFCVWFydk1nVW9B/QUFBTS9taWNoaS1j/YXQuZ2lm.gif" alt="Love GIF">
+  </div>
+  <p>Always yours 💕</p>
+</div>
+
+<script>
+let pages = document.querySelectorAll('.page');
+let current = 0;
+let musicStarted = false;
+let music = document.getElementById("bgMusic");
+
+function nextPage(){
+
+  // Start music only after first heart click
+  if(current === 0 && !musicStarted){
+    music.play();
+    musicStarted = true;
+  }
+
+  pages[current].classList.remove('active');
+  current++;
+  if(current < pages.length){
+    pages[current].classList.add('active');
+  }
+}
+
+/* Floating hearts */
+setInterval(()=>{
+  const heart=document.createElement('div');
+  heart.className="heart";
+  heart.innerHTML="💖";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.fontSize=(15+Math.random()*20)+"px";
+  heart.style.animationDuration=(6+Math.random()*4)+"s";
+  document.body.appendChild(heart);
+  setTimeout(()=>heart.remove(),9000);
+},400);
+</script>
+
+</body>
+</html>
